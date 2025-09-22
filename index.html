@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+        <link rel="icon" href="https://pngicon.ru/file/uploads/svetofor-128x128.png" type="image/x-icon">
+
+    <meta charset="UTF-8">
+    <title>СВЕТОФОР</title>
+  <style>
+   table {
+    border: 1px solid green;
+    margin: auto;
+   }
+tr{
+height: 550px;
+}
+.circle {
+  width: 530px;
+  height: 530px;
+  background-color: red;
+  border-radius: 50%;
+}
+.circleOne {
+  width: 530px;
+  height: 530px;
+  background-color: green;
+  border-radius: 50%;
+}
+.circleTwo {
+  width: 530px;
+  height: 530px;
+  background-color: black;
+  border-radius: 50%;
+}
+.circleThree{
+  width: 530px;
+  height: 530px;
+  background-color: black;
+  border-radius: 50%;
+}
+p {
+text-align: center;
+font-size: 30px;
+
+}
+
+  </style>
+</head>
+<body>
+   <table style="background-color: black;">
+<tr>
+<td>
+<div id="red" style="display:inline;"><button onclick="button3()" class="circle"></button>
+</div>
+<div id="blackOne" style="display:none;">
+<button onclick="button2()" class="circleTwo"></button>
+</div>
+</td>
+</tr>
+<tr>	
+<td>
+<div id="green" style="display:none;">
+<button onclick="button4()" class="circleOne"></button>
+</div>
+<div id="blackTwo" style="display:inline;">
+<button onclick="button1()" class="circleTwo"></button>
+</div>
+</td>
+</tr>
+</table>
+<p>нажми на светофор, чтобы переключить цвет</p>
+<script>
+function button1(){
+let knopkaGreenOne= document.getElementById('blackTwo');
+let knopkaGreenTwo= document.getElementById('green');
+let knopkaRedOne= document.getElementById('red');
+let knopkaRedTwo= document.getElementById('blackOne');
+
+knopkaGreenOne.style.display='none';
+knopkaGreenTwo.style.display='inline';
+knopkaRedOne.style.display='none';
+knopkaRedTwo.style.display='inline'
+};
+function button2(){
+let knopkaGreenOne= document.getElementById('blackTwo');
+let knopkaGreenTwo= document.getElementById('green');
+let knopkaRedOne= document.getElementById('red');
+let knopkaRedTwo= document.getElementById('blackOne');
+
+knopkaGreenOne.style.display='inline';
+knopkaGreenTwo.style.display='none';
+knopkaRedOne.style.display='inline';
+knopkaRedTwo.style.display='none'
+};
+function button3(){
+let knopkaGreenOne= document.getElementById('blackTwo');
+let knopkaGreenTwo= document.getElementById('green');
+let knopkaRedOne= document.getElementById('red');
+let knopkaRedTwo= document.getElementById('blackOne');
+
+knopkaGreenOne.style.display='none';
+knopkaGreenTwo.style.display='inline';
+knopkaRedOne.style.display='none';
+knopkaRedTwo.style.display='inline'
+};
+function button4(){
+let knopkaGreenOne= document.getElementById('blackTwo');
+let knopkaGreenTwo= document.getElementById('green');
+let knopkaRedOne= document.getElementById('red');
+let knopkaRedTwo= document.getElementById('blackOne');
+
+knopkaGreenOne.style.display='inline';
+knopkaGreenTwo.style.display='none';
+knopkaRedOne.style.display='inline';
+knopkaRedTwo.style.display='none'
+};
+
+</script>
+
+</body>
+</html>
